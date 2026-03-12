@@ -10,7 +10,7 @@ TrasparenzAI è una piattaforma open-source sviluppata dal Consiglio Nazionale d
 **Funzionalità Principali**
 •	Monitoraggio automatico: Analizza le sezioni “Amministrazione Trasparente” dei siti web, verificando la presenza delle sezioni pubblicate secondo gli standard normativi.
 •	Segnalazione delle anomalie: Evidenzia automaticamente eventuali mancanze di sezioni informative.
-•	Accesso centralizzato: Offre un punto unico di accesso alle informazioni pubbliche, superando la frammentazione tra i vari siti web delle amministrazioni1.
+•	Accesso centralizzato: Offre un punto unico di accesso alle informazioni pubbliche, superando la frammentazione tra i vari siti web delle amministrazioni.
 •	Partecipazione civica: Guida cittadini e stakeholder nella consultazione dei dati, promuovendo la trasparenza e la cultura della legalità.
 
 **Obiettivi e Benefici**
