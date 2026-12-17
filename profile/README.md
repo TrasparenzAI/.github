@@ -18,9 +18,9 @@ TrasparenzAI è una piattaforma open-source sviluppata dal Consiglio Nazionale d
 •	Prevenzione della corruzione: Consente un controllo diffuso e sistematico, riducendo i rischi di fenomeni corruttivi.
 
 **Approfondimenti e Documentazione**
-•	Il progetto: https://progetto.trasparenzai.it
-•	Sito prototipo di studio: https://www.trasparenzai.it
-•	Documentazione: https://trasparenzai.github.io
+Il progetto: https://progetto.trasparenzai.it
+Prototipo di studio: https://www.trasparenzai.it
+Documentazione: https://trasparenzai.github.io
 
 In sintesi, TrasparenzAI rappresenta la risposta tecnologica per una pubblica amministrazione più trasparente, efficiente e aperta al controllo dei cittadini, attraverso una piattaforma digitale unica e interoperabile per la consultazione dei dati pubblici.
 
